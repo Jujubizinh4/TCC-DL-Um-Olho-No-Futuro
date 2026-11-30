@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Um Olho  no Futuro </title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+    <div class="container">
+        <h1>ᗪᒪ ᑌᗰ OᒪᕼO ᑎO ᖴᑌTᑌᖇO</h1>
+        <p>A história de David Lucas, um jovem que transformou desafios em conquistas e encontrou na tecnologia uma forma de enxergar um futuro sem limites.</p>
+        <div class="story-menu" aria-label="Partes da história original">
+            <button class="story-button" type="button" data-modal="inicio">Página 1: O Início</button>
+            <button class="story-button" type="button" data-modal="desafios">Página 2: Os Desafios</button>
+            <button class="story-button" type="button" data-modal="virada">Página 3: A Virada</button>
+            <button class="story-button" type="button" data-modal="legado">Página 4: O Legado</button>
+        </div>
+        <a class="section-link" href="#curiosidades-da-obra">Curiosidades da obra</a>
+    </div>
+</header>
+
+<section class="section" id="pagina-1">
+    <div class="container">
+        <h2>O Início</h2>
+        <p>Lucas nasceu no dia 11 de abril de 2000, uma época em que seus pais não tinham uma condição muito boa de Vida, tinham o básico para o dia a dia sem luxos e na  mesma época que os computadores começaram a ganhar popularidade entre as famílias</p>
+        <button class="section-link" type="button" data-modal="inicio">Abrir página 1 da história</button>
+    </div>
+</section>
+
+<section class="section image-story" id="historia-desenhada">
+    <div class="container">
+        <h2>Historia Ilustrada de DL</h2>
+        <div class="image-story-grid">
+            <div class="image-slot">
+                <img src="A Jornada de Lucas na Tecnologia.png" alt="História ilustrada da jornada de Lucas na tecnologia">
+            </div>
+            <div class="image-slot">
+                <img src="Antes de Nascer_ A Espera por Lucas.png" alt="A espera por Lucas antes do nascimento">
+            </div>
+            <div class="image-slot">
+                <img src="O nascimento e a jornada de Lucas.png" alt="Nascimento de Lucas e início de sua jornada">
+            </div>
+            <div class="image-slot">
+                <img src="Descobrindo as palavras 2005.png" alt="Lucas descobrindo as palavras e aprendendo a ler em 2005">
+            </div>
+            <div class="image-slot">
+                <img src="Um computador e uma descoberta 2008.png" alt="Lucas e o irmão descobrem um computador em 2008">
+            </div>
+            <div class="image-slot">
+                <img src="Fim do primeiro capítulo.png" alt="Narradora encerra o primeiro capítulo da história de David Lucas">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section dark" id="pagina-2">
+    <div class="container">
+        <h2>Os Desafios</h2>
+        <p>Sem muitos recursos, ele passou anos estudando por conta própria, utilizando conteúdos gratuitos e dedicando horas diárias ao aprendizado, ao ponto de passar noites em claro somente estudando e fazendo cursos.</p>
+        <button class="section-link" type="button" data-modal="desafios">Abrir página 2 da história</button>
+    </div>
+</section>
+
+<section class="section" id="pagina-3">
+    <div class="container">
+        <h2>A Virada</h2>
+        <p>Aos 21 anos, conseguiu sua primeira oportunidade profissional. Foi o começo de uma trajetória marcada por inovação e crescimento.</p>
+        <button class="section-link" type="button" data-modal="virada">Abrir página 3 da história</button>
+    </div>
+</section>
+
+<section class="section dark" id="pagina-4">
+    <div class="container">
+        <h2>O Legado</h2>
+        <p>Hoje, Lucas ajuda jovens a ingressarem no mercado de tecnologia, compartilhando conhecimento e inspirando novas gerações.</p>
+        <button class="section-link" type="button" data-modal="legado">Abrir página 4 da história</button>
+    </div>
+</section>
+
+<section class="section" id="curiosidades-da-obra">
+    <div class="container">
+        <h2>Curiosidades da obra</h2>
+        <div class="curiosities-content">
+            <article class="curiosity-card">
+                <h3>Por que criei esta landing page</h3>
+                <p>Esta Landing Page foi criada pela Julia Helena irmã mais nova de David Lucas, com o objetivo de homenagear meu irmão e compartilhar sua história tão dificil com as outras pessoas, afinal de contas ele que me inspirou e me mostrou o poder da tecnologia, que é capaz de transformar a vida das pessoas, como transformou a dele para melhor e a minha.</p>
+            </article>
+            <article class="curiosity-card">
+                <h3>Imagens de referência</h3>
+                <div class="reference-images">
+                    <img src="Referencia familiar 2009.png" alt="Família de Lucas reunida em 2009">
+                    <img src="Referencia familiar 2.png" alt="Lucas e familiares reunidos">
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<div class="modal-overlay" id="story-modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" aria-label="Fechar modal">&times;</button>
+        <span class="modal-page" id="modal-page"></span>
+        <h2 id="modal-title"></h2>
+        <p id="modal-text"></p>
+        <a class="modal-action" id="modal-action" href="#pagina-1">Ir para esta parte</a>
+    </div>
+</div>
+
+<footer>
+    <p>feita por Julia com ajuda do peteco e do prof Rossi</p>
+</footer>
+<script>
+const storyParts = {
+    inicio: {
+        page: 'Introdução de "DL Um Olho No Futuro"',
+        title: 'O Início',
+        text: 'primeiro capitulo da historia de David Lucas, será narrada e ilustrada sua infância do nascimento ate seus 8 anos de idade, mostrando como ele começou a se interessar por tecnologia e como isso moldou sua visão do Futuro',
+        target: '#pagina-1'
+    },
+    desafios: {
+        page: 'Os Desafios da Vida de DL',
+        title: 'Os Desafios',
+        text: 'Sem muitos recursos, ele passou anos estudando por conta própria, utilizando conteúdos gratuitos muitas vezes do youtube e fazendo cursos paralelos dedicando horas diárias ao aprendizado.',
+        target: '#pagina-2'
+    },
+    virada: {
+        page: 'Página 3 da história original',
+        title: 'A Virada',
+        text: 'Aos 21 anos, conseguiu sua primeira oportunidade profissional. Foi o começo de uma trajetória marcada por inovação e crescimento.',
+        target: '#pagina-3'
+    },
+    legado: {
+        page: 'Página 4 da história original',
+        title: 'O Legado',
+        text: 'Hoje, Lucas ajuda jovens a ingressarem no mercado de tecnologia, compartilhando conhecimento e inspirando novas gerações.',
+        target: '#pagina-4'
+    }
+};
+
+const modal = document.querySelector('#story-modal');
+const modalPage = document.querySelector('#modal-page');
+const modalTitle = document.querySelector('#modal-title');
+const modalText = document.querySelector('#modal-text');
+const modalAction = document.querySelector('#modal-action');
+const closeButton = document.querySelector('.modal-close');
+
+function openStoryModal(partName) {
+    const part = storyParts[partName];
+    if (!part) return;
+
+    modalPage.textContent = part.page;
+    modalTitle.textContent = part.title;
+    modalText.textContent = part.text;
+    modalAction.href = part.target;
+    modal.classList.add('active');
+    modal.setAttribute('aria-hidden', 'false');
+    closeButton.focus();
+}
+
+function closeStoryModal() {
+    modal.classList.remove('active');
+    modal.setAttribute('aria-hidden', 'true');
+}
+
+document.querySelectorAll('[data-modal]').forEach((button) => {
+    button.addEventListener('click', () => openStoryModal(button.dataset.modal));
+});
+
+closeButton.addEventListener('click', closeStoryModal);
+modal.addEventListener('click', (event) => {
+    if (event.target === modal) closeStoryModal();
+});
+modalAction.addEventListener('click', closeStoryModal);
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') closeStoryModal();
+});
+</script>
+</body>
+</html>
